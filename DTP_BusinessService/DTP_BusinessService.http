@@ -1,0 +1,6 @@
+@DTP_BusinessService_HostAddress = http://localhost:5294
+
+GET {{DTP_BusinessService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

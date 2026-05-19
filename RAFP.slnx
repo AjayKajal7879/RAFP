@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DTP_BusinessService/DTP_BusinessService.csproj" />
+  <Project Path="DTP_DataService/DTP_DataService.csproj" />
+</Solution>
